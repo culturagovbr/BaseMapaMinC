@@ -52,3 +52,9 @@
 [submodule "plugins/GovBrSatisfaction"]
 	path = plugins/GovBrSatisfaction
 	url = https://github.com/culturagovbr/plugin-GovBrSatisfaction.git
+[submodule "themes/MestresDaCultura"]
+	path = themes/MestresDaCultura
+	url = https://github.com/culturagovbr/theme-MestresDaCultura.git
+[submodule "plugins/MDC"]
+	path = plugins/MDC
+	url = https://github.com/culturagovbr/plugin-MestresDaCultura.git
