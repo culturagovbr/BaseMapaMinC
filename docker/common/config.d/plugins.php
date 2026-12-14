@@ -15,6 +15,7 @@ return [
         'SNIICDataStandard',
         'Security',
         'GovBrSatisfaction',
+        'MDC',
         'Metabase' => [
             'namespace' => 'Metabase',
             'config' => [
