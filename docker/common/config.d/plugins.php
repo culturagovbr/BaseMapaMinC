@@ -16,6 +16,7 @@ return [
         'Security',
         'GovBrSatisfaction',
         'MDC',
+        'CertificateIssuer',
         'Metabase' => [
             'namespace' => 'Metabase',
             'config' => [
