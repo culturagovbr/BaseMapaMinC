@@ -58,3 +58,6 @@
 [submodule "plugins/MDC"]
 	path = plugins/MDC
 	url = https://github.com/culturagovbr/plugin-MestresDaCultura.git
+[submodule "plugins/CertificateIssuer"]
+	path = plugins/CertificateIssuer
+	url = https://github.com/culturagovbr/plugin-CertificateIssuer.git
